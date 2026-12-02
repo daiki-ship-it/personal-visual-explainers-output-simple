@@ -9,8 +9,7 @@
 ```
 personal-visual-explainers/
 ├── .claude/skills/
-│   ├── creating-skills/                  ← スキルの作り方ガイド
-│   └── creating-visual-explainers/       ← 図解を生成するスキル（配布済みの図解ツールと同じもの）
+│   ├── creating-visual-explainers/       ← 図解を生成するスキル（配布済みの図解ツールと同じもの）
 │   └── diagram-partnership-sync/         ← 図解スキル（例：会議サマリー用）
 ├── docs/
 │   └── change-history.md                 ← 「誰が・いつ・何を・どのように」を追う手順
@@ -23,12 +22,13 @@ personal-visual-explainers/
 
 | フォルダ | 説明 |
 |---------|------|
-| `.claude/skills/creating-skills/` | スキルの作り方ガイド。設計原則・パターン集・チェックリストが入っています |
 | `.claude/skills/creating-visual-explainers/` | 図解HTMLを生成するスキル。配布済みの図解ツールと同じものです |
 | `.claude/skills/diagram-partnership-sync/` | 図解スキルの例（会議サマリーを1枚にまとめる） |
 | `docs/` | 運用ドキュメント（変更履歴の見方など） |
 | `scripts/` | 補助コマンド（変更履歴の一覧表示など） |
 | `output/` | 生成した図解の保存先 |
+
+スキルの作り方ガイド（`creating-skills`）は、このリポジトリではなくユーザー全体の正本 `~/.claude/skills/creating-skills/` を使います。
 
 ## 変更履歴（誰が・いつ・何を・どのように）
 
